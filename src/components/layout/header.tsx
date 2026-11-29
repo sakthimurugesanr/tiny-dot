@@ -15,10 +15,10 @@ export function Header() {
         prefetch={false}
         href="/"
         className="brand"
-        aria-label="Tiny Dot’s miniatures home"
+        aria-label="TINY FACTORY home"
       >
         <span>
-          Tiny Dot’s<small>miniatures</small>
+          TINY FACTORY<small>maniature</small>
         </span>
       </Link>
       <nav className="desktop-nav" aria-label="Main navigation">
@@ -58,7 +58,7 @@ export function Header() {
             <Dialog.Overlay className="menu-overlay" />
             <Dialog.Content className="mobile-menu">
               <Dialog.Title className="eyebrow">
-                Explore Tiny Dot’s miniatures
+                Explore TINY FACTORY
               </Dialog.Title>
               <Dialog.Description className="sr-only">
                 Studio navigation

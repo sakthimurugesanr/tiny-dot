@@ -1830,6 +1830,10 @@
     white-space: nowrap;
     flex-shrink: 0;
   }
+  #our-work .work-filters {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
   .occasion-grid {
     grid-template-columns: 1fr;
     gap: 32px;
@@ -2251,14 +2255,12 @@ footer .footer-bottom {
   padding: 64px clamp(28px, 4vw, 64px);
   border: 1px solid #dfe5d9;
   border-radius: 28px;
-  background: #f5f5f8;
   overflow: hidden;
 }
 .hero-background {
   position: absolute;
   inset: 0 0 0 35%;
   z-index: -2;
-  background: #dce8f6;
 }
 .hero-background-slide {
   position: absolute;
@@ -2278,15 +2280,6 @@ footer .footer-bottom {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background:
-    linear-gradient(
-      90deg,
-      #f5f5f8 15%,
-      #f5f5f8f5 30%,
-      #f5f5f8b3 44%,
-      #f5f5f810 70%
-    ),
-    linear-gradient(0deg, #173b7240, transparent 45%);
   pointer-events: none;
 }
 .cinematic-hero-copy {
@@ -2408,16 +2401,6 @@ footer .footer-bottom {
   }
   .hero-background-slide img {
     object-position: 50% 65%;
-  }
-  .cinematic-hero::after {
-    background: linear-gradient(
-      180deg,
-      #f5f5f8 0%,
-      #f5f5f8 36%,
-      #f5f5f8e6 50%,
-      #f5f5f800 72%,
-      #173b7225 100%
-    );
   }
   .cinematic-hero-copy {
     max-width: 520px;

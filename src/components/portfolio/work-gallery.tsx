@@ -77,8 +77,8 @@ export function WorkGallery({
   const closePhoto = useCallback(() => setSelected(null), []);
   return (
     <>
-      {!preview && (
-        <div className="work-toolbar">
+      <div className="work-toolbar">
+        {!preview && (
           <div className="work-tabs" role="group" aria-label="Media type">
             <button
               aria-pressed={type === "photos"}
@@ -95,28 +95,28 @@ export function WorkGallery({
               Films
             </button>
           </div>
-          <div
-            className="work-filters"
-            role="group"
-            aria-label="Filter client work"
-          >
-            {mediaCategories.map((c) => (
-              <button
-                key={c.slug}
-                aria-pressed={category === c.slug}
-                onClick={() => setCategory(c.slug)}
-              >
-                {c.label}
-              </button>
-            ))}
-          </div>
+        )}
+        <div
+          className="work-filters"
+          role="group"
+          aria-label="Filter work by category"
+        >
+          {mediaCategories.map((c) => (
+            <button
+              key={c.slug}
+              aria-pressed={category === c.slug}
+              onClick={() => setCategory(c.slug)}
+            >
+              {c.label}
+            </button>
+          ))}
         </div>
-      )}
+      </div>
       {preview || type === "photos" ? (
         <>
           <p className="work-count" role="status">
             {preview
-              ? "A few favourites from the workbench"
+              ? `Showing ${visiblePhotos.length} of ${photos.length} photos`
               : "Handmade by Tiny Dot’s"}
           </p>
           <div
